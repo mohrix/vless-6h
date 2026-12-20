@@ -1,0 +1,33 @@
+{
+  "outbounds": [
+    {
+      "protocol": "vless",
+      "settings": {
+        "vnext": [
+          {
+            "address": "203.0.113.10",
+            "port": 443,
+            "users": [
+              {
+                "id": "dfae24fc-ef99-40e4-9ad6-d0019ed06100",
+                "flow": "xtls-rprx-vision",
+                "encryption": "none"
+              }
+            ]
+          }
+        ]
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "serverName": "www.youtube.com",
+          "fingerprint": "chrome",
+          "publicKey": "0UPlTbG-Cx8dGSuvuRvg3mKVeO0mb8CfO6wlEnpdVXM",
+          "shortId": "923bf6a93e184b9c",
+          "spiderX": "/"
+        }
+      }
+    }
+  ]
+}

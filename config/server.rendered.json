@@ -1,0 +1,49 @@
+{
+  "inbounds": [
+    {
+      "tag": "vless-reality",
+      "listen": "0.0.0.0",
+      "port": 443,
+      "protocol": "vless",
+      "settings": {
+        "clients": [
+          {
+            "id": "dfae24fc-ef99-40e4-9ad6-d0019ed06100",
+            "flow": "xtls-rprx-vision"
+          }
+        ],
+        "decryption": "none"
+      },
+      "streamSettings": {
+        "network": "tcp",
+        "security": "reality",
+        "realitySettings": {
+          "show": false,
+          "dest": "www.youtube.com:443",
+          "xver": 0,
+          "serverNames": [
+            "www.youtube.com"
+          ],
+          "privateKey": "GNi2Vyh4unMSr9vHFmshcps6SonWBzNzYffIl2oqZ1E",
+          "shortIds": [
+            "923bf6a93e184b9c"
+          ]
+        }
+      },
+      "sniffing": {
+        "enabled": true,
+        "destOverride": [
+          "http",
+          "tls",
+          "quic"
+        ]
+      }
+    }
+  ],
+  "outbounds": [
+    {
+      "protocol": "freedom",
+      "tag": "direct"
+    }
+  ]
+}
