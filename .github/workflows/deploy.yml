@@ -1,0 +1,28 @@
+name: vless-reality-6h
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Xray-core
+        run: |
+          curl -fsSL https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip -o xray.zip
+          unzip -q xray.zip xray && chmod +x xray && sudo mv xray /usr/local/bin/xray
+      - name: Generate
+        env:
+          SERVER_IP: ${{ secrets.SERVER_IP }}
+          SNI_HOST: ${{ vars.SNI_HOST || 'www.i.ytimg.com' }}
+        run: bash scripts/generate.sh
+      - name: Commit
+        run: |
+          git config user.name vless-bot
+          git config user.email vless-bot@users.noreply.github.com
+          git add output/vless.txt config/server.rendered.json config/client.rendered.json
+          git diff --cached --quiet || git commit -m "rotate ($(date -u +%FT%TZ))"
+          git push
