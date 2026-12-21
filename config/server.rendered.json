@@ -8,7 +8,7 @@
       "settings": {
         "clients": [
           {
-            "id": "dfae24fc-ef99-40e4-9ad6-d0019ed06100",
+            "id": "337f2c7b-75e6-4a93-b965-d4cfb3a4b9e2",
             "flow": "xtls-rprx-vision"
           }
         ],
@@ -24,9 +24,9 @@
           "serverNames": [
             "www.youtube.com"
           ],
-          "privateKey": "GNi2Vyh4unMSr9vHFmshcps6SonWBzNzYffIl2oqZ1E",
+          "privateKey": "sDNX281SdGc9F03NQjr3vFhJ7Es-vMG0JxqNiSrg2G8",
           "shortIds": [
-            "923bf6a93e184b9c"
+            "4d92601b95e776f2"
           ]
         }
       },
