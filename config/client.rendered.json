@@ -9,7 +9,7 @@
             "port": 443,
             "users": [
               {
-                "id": "a21252de-df21-47de-b098-671f04962f4a",
+                "id": "b8471132-6e34-45f8-be2c-642ba841f9e8",
                 "flow": "xtls-rprx-vision",
                 "encryption": "none"
               }
@@ -23,8 +23,8 @@
         "realitySettings": {
           "serverName": "www.youtube.com",
           "fingerprint": "chrome",
-          "publicKey": "M0ZA1icJ_ALXBkvMnAtbaY9CwtJ3e6HUtyt4eJlD0x4",
-          "shortId": "eebda76ea12e7936",
+          "publicKey": "XwfqQRxWdAd2-dIYXzrwFlGOv9qftcnTME_nWbRChT8",
+          "shortId": "b2113fc91ff72b30",
           "spiderX": "/"
         }
       }
